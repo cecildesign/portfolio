@@ -1,0 +1,2550 @@
+{
+  "site": {
+    "name": "Cecil Campbell",
+    "role": "Senior UX & Product Designer",
+    "location": "London, UK",
+    "headline": "I design *learning products* and the *flows* that make them *feel simple*.",
+    "intro": "I'm a product designer with experience across edtech and fintech: AI course building at Grasp, tutor onboarding at Tutorful, and conversion work at Experian.",
+    "email": "cecil.g.campbell@gmail.com",
+    "cv": "assets/resume/Cecil-Campbell-Senior-UX-Designer-CV.pdf",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/cecilcampbell/"
+      ]
+    ],
+    "companies": [
+      "UCL",
+      "Grasp",
+      "Tutorful",
+      "Experian"
+    ],
+    "now": [
+      "Available for product design and senior UX design roles.",
+      "Full-time or contract · Hybrid"
+    ],
+    "about": {
+      "title": "About *me*",
+      "lead": "Senior UX and product designer with 13 years' experience across global organisations and early-stage startups. I lead design end to end, from research and discovery to accessible, shipped product, and I've managed and mentored designers along the way.",
+      "bio": [
+        "For the last four years I've designed **EdTech** products. As the sole product designer at Grasp, I worked directly with the founder, university professors and engineers to shape what we built. I led **Pathways**, a personalised learning product that adapts to each learner, from first interview to release, and designed **Concepts** with professors, turning prerequisite concept maps into journeys students could follow.",
+        "Before Grasp, I was at Tutorful, designing everything tutors touch, from sign-up to job search. My onboarding redesign increased completion by **12%**, an in-person lesson capacity feature reached **37% of hybrid tutors in two months**, and I built the app's design system across native iOS, Android and custom components.",
+        "I started in visual design. Over nearly nine years at Experian I grew from artworker to senior digital designer. I made the Experian Boost explainer video, which helped attract **500,000+ users in six months**, then co-led the redesign of account management, login and 2FA journeys, and line managed a designer and a pool of freelancers.",
+        "That mix shapes how I work: research-led UX, careful UI craft, and the judgement to balance user needs, technical constraints and business goals."
+      ],
+      "approach": [
+        [
+          "Research before pixels",
+          "I co-led interviews, surveys and performance analysis at Grasp and Tutorful, and turned what we learned into product priorities."
+        ],
+        [
+          "Test early, ship often",
+          "I prototype quickly and validate with usability tests and A/B tests. At Grasp we worked in one-week cycles, and I reviewed every build before release."
+        ],
+        [
+          "Systems that scale",
+          "I built Tutorful's app design system across iOS, Android and custom components, which reduced duplicated effort and sped up delivery."
+        ],
+        [
+          "Accessible by default",
+          "I design to WCAG 2.2 AA. At Tutorful I launched a Tutor Resource Centre with captioned training videos."
+        ],
+        [
+          "Lead and grow people",
+          "I've line managed a designer, hired and directed freelancers, and sat on Product Owner hiring panels at two companies."
+        ],
+        [
+          "Close to the problem",
+          "I helped set up learner communities in Bengaluru and Hyderabad, so insight from international students came straight back into the product."
+        ]
+      ],
+      "experience": [
+        [
+          "Product Designer, Freelance",
+          "UCL and small businesses",
+          "Jul 2026 – Present",
+          "UX and product design consultancy focused on research and conversion. I benchmarked and audited UCL's Holistic Design Thinking and Practice course page, and built a business case for changes to increase sign-ups."
+        ],
+        [
+          "Product Designer",
+          "Grasp",
+          "Oct 2023 – Jun 2026",
+          "Sole designer at an early-stage EdTech startup. I led Pathways end to end, designed Concepts with university professors, co-led discovery, and designed launch marketing and email campaigns."
+        ],
+        [
+          "Product Designer",
+          "Tutorful",
+          "Aug 2022 – Sep 2023",
+          "Tutor-facing product, from onboarding to job search. Onboarding redesign: **+12% completion**. In-person lesson capacity: **37% of hybrid tutors in two months**. I also built the app design system and ran A/B tests on tutor engagement."
+        ],
+        [
+          "Senior Digital Designer",
+          "Experian",
+          "Nov 2020 – Jul 2022",
+          "Led design for e-commerce and product optimisation, and line managed one designer. I co-led the account management, login and 2FA redesign. My Boost landing pages raised comprehension from **4 to 6 of 8** test participants."
+        ],
+        [
+          "Digital Designer",
+          "Experian",
+          "Aug 2015 – Nov 2020",
+          "Marketing design for B2C and B2B audiences. I produced the Experian Boost explainer video (**500,000+ users in six months**), co-led the 2016 global rebrand rollout, and was nominated at the Content Marketing Awards 2017."
+        ],
+        [
+          "Creative Artworker",
+          "Experian",
+          "Oct 2013 – Aug 2015",
+          "Digital and print campaign assets with agencies, and tender submissions that helped win new business with Lloyds Bank and Barclaycard."
+        ],
+        [
+          "Freelance Graphic Designer",
+          "Self-employed",
+          "Sep 2010 – Aug 2013",
+          "Brand identities, event collateral and marketing assets for e-commerce businesses, event companies and community organisations."
+        ]
+      ],
+      "skills": [
+        [
+          "Research & strategy",
+          "User research and interviews · A/B testing · Service design · Product strategy"
+        ],
+        [
+          "UX & interaction",
+          "User-centred design · Information architecture · Interaction design · Wireframing and prototyping"
+        ],
+        [
+          "UI & systems",
+          "UX/UI design · Design systems · Accessibility (WCAG 2.2 AA) · Figma"
+        ],
+        [
+          "Leadership & delivery",
+          "Team leadership and mentoring · Stakeholder management · Agile delivery · AI tools (Claude, ChatGPT, Gemini)"
+        ]
+      ],
+      "education": [
+        [
+          "Holistic Design Thinking and Practice, short course",
+          "University College London (UCL)",
+          "Jul 2026"
+        ],
+        [
+          "BA (Hons) Graphic Product Innovation",
+          "University of the Arts London",
+          "2009 – 2013"
+        ],
+        [
+          "Diploma in Art & Design",
+          "University of the Arts London",
+          "2008 – 2009"
+        ]
+      ]
+    }
+  },
+  "projects": [
+    {
+      "slug": "grasp-pathways",
+      "title": "Grasp Pathways: a personalised route from what you know to what you want to understand",
+      "summary": "Grasp's first 0→1 consumer product: an AI learning path that finds the quickest route from what someone knows to what they need to know. It found product–market fit.",
+      "tags": [
+        "AI",
+        "Consumer",
+        "0→1"
+      ],
+      "years": "2023 – 2026",
+      "meta_line": [
+        "Grasp",
+        "Consumer web & mobile web",
+        "Oct 2023 – Jun 2026",
+        "Product Designer (sole designer)"
+      ],
+      "cover": {
+        "desktop": "grasp-pathways/fCourseChatDesk.jpg",
+        "mobile": [
+          "grasp-pathways/fCourseMob.jpg",
+          "grasp-pathways/fReadyChatMob.jpg"
+        ],
+        "tone": "green",
+        "chips": [
+          "First lesson ready in ~3 min",
+          "Ask your mentor"
+        ]
+      },
+      "hero": {
+        "desktop": "grasp-pathways/fCourseChatDesk.jpg",
+        "mobile": [
+          "grasp-pathways/fCourseMob.jpg",
+          "grasp-pathways/fReadyChatMob.jpg"
+        ],
+        "tone": "green",
+        "chips": [
+          "First lesson ready in ~3 min",
+          "Ask your mentor"
+        ]
+      },
+      "metrics": [
+        [
+          "~3 min",
+          "to the first lesson"
+        ],
+        [
+          "1 in 3",
+          "learners used the mentor in week one"
+        ]
+      ],
+      "chapters": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "p": "Grasp Pathways was Grasp's first 0→1 consumer product, and the one that found product–market fit. As the sole product designer, I led its design end to end, from discovery through to delivery."
+            },
+            {
+              "p": "Adults increasingly need to keep learning. AI is automating work that was once a profession for life, and entry-level roles are getting fewer. The people we designed for had a clear goal, such as a promotion, a new role or a personal project, but limited time and too much content with no clear path through it. They also differed in how they wanted to learn: some wanted the essentials fast, others wanted depth. Pathways had to find the quickest route from what each learner already knows to what they need to know."
+            },
+            {
+              "problem": "It's possible to learn anything online, yet in practice it rarely works. One-size-fits-all courses ignore what learners actually want, goals are abandoned because the path isn't clear, and time is wasted on content that isn't relevant."
+            },
+            {
+              "outcomes": [
+                "Found product–market fit as Grasp's first consumer product",
+                "Courses tailored to each learner's background, goal, available time and learning style",
+                "A first lesson in about three minutes, with the rest of the course building in the background"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Role",
+          "blocks": [
+            {
+              "p": "I was the sole product designer, responsible for everything from discovery and information architecture to interaction design, prototyping and detailed UI. I worked directly with the founder and engineering team, releasing core flows first, often in one-week cycles, and reviewing builds before release."
+            },
+            {
+              "cards": [
+                [
+                  "Research into decisions",
+                  "I co-led discovery through user interviews and performance analysis, and turned what we learned into product priorities with the founder."
+                ],
+                [
+                  "Learners beyond the screen",
+                  "I helped establish learning communities in Bengaluru and Hyderabad, bringing what international learners taught us back into product discussions."
+                ],
+                [
+                  "Prototype, test, iterate",
+                  "I tested concepts early with interactive prototypes, so we could see whether an idea worked before committing engineering time."
+                ],
+                [
+                  "Quality through delivery",
+                  "I took ownership of design quality through to release, reviewing builds and working with engineers to resolve inconsistencies."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discovery",
+          "blocks": [
+            {
+              "h": "The core flow"
+            },
+            {
+              "p": "I mapped the core flow end to end, from arriving on Grasp to finishing a module, and used it with a journey map and prototypes to agree a direction with the founder and engineers."
+            },
+            {
+              "swimlanes": [
+                {
+                  "stage": "Arrive",
+                  "steps": [
+                    ">Landing page",
+                    "?Has an account?",
+                    {
+                      "branch": [
+                        "No: sign up, verify email",
+                        "Yes: go to homepage"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "stage": "Personalise",
+                  "steps": [
+                    "Welcome: add background",
+                    {
+                      "branch": [
+                        "Upload a CV",
+                        "Add details manually"
+                      ]
+                    },
+                    "!Personalised goal suggestions"
+                  ]
+                },
+                {
+                  "stage": "Goal setting",
+                  "steps": [
+                    "What will you study today?",
+                    [
+                      "Type a goal",
+                      "or pick a suggestion"
+                    ]
+                  ]
+                },
+                {
+                  "stage": "Course generation",
+                  "steps": [
+                    "Open course chat",
+                    [
+                      "Mentor asks a question",
+                      "~3 questions"
+                    ],
+                    "Draft 1",
+                    [
+                      "Mentor review",
+                      "compare with previous draft"
+                    ],
+                    "Draft X",
+                    "!Create final course"
+                  ]
+                },
+                {
+                  "stage": "Lesson generation",
+                  "steps": [
+                    "!Write Module 1 first",
+                    [
+                      "Email",
+                      "when the first module is ready"
+                    ],
+                    "Visit lesson"
+                  ]
+                },
+                {
+                  "stage": "Learning",
+                  "steps": [
+                    "Complete lesson",
+                    "Complete module",
+                    "!Build module 2",
+                    ">Finish course"
+                  ]
+                }
+              ],
+              "caption": "Rebuilt from the Pathways user flow in Figma. Highlighted steps are where I focused the redesign."
+            },
+            {
+              "h": "Where it broke down"
+            },
+            {
+              "p": "The low point was the wait between agreeing a course and being able to start it. Learners waited minutes with no feedback, pressed buttons to move the AI along, and generated one module at a time."
+            },
+            {
+              "journey": {
+                "persona": "Archetype: a self-directed learner.",
+                "goal": "Wants a short course on a topic they care about, fitted around work.",
+                "stages": [
+                  {
+                    "name": "Arrive",
+                    "doing": "Lands on the homepage and types a goal",
+                    "thinking": "Can this actually teach me what I need?",
+                    "feeling": 1,
+                    "pain": "A blank prompt; unsure what to ask for",
+                    "opportunity": "Background from a CV or typed in, plus goal suggestions"
+                  },
+                  {
+                    "name": "Shape the course",
+                    "doing": "Answers questions on time, style and depth, then reviews drafts",
+                    "thinking": "Is it listening to me?",
+                    "feeling": 1,
+                    "pain": "Opening a draft hid the conversation",
+                    "opportunity": "Drafts open beside the chat, with Suggest changes or Keep going"
+                  },
+                  {
+                    "name": "Wait",
+                    "doing": "Presses Make course, then Write lessons, then waits",
+                    "thinking": "How long will this take? Is it stuck?",
+                    "feeling": -2,
+                    "pain": "Minutes of silence, manual triggers, one module at a time",
+                    "opportunity": "Course skeleton, Module 1 first in ~3 minutes, email when ready"
+                  },
+                  {
+                    "name": "Learn",
+                    "doing": "Opens the first lesson",
+                    "thinking": "Finally. But I've got a question.",
+                    "feeling": 0,
+                    "pain": "The mentor hid behind an unlabelled icon",
+                    "opportunity": "An Ask your mentor button and highlight-to-ask"
+                  },
+                  {
+                    "name": "Get unstuck",
+                    "doing": "Asks the mentor; the answer is slow or wrong",
+                    "thinking": "I can't stop it, I just have to wait",
+                    "feeling": -1,
+                    "pain": "No way to stop, edit or retry",
+                    "opportunity": "Stop, edit and retry states for every response"
+                  },
+                  {
+                    "name": "Come back",
+                    "doing": "Returns to carry on with the course",
+                    "thinking": "Good, it's ready where I left it",
+                    "feeling": 2,
+                    "pain": "Later modules needed building one by one",
+                    "opportunity": "Generate the rest of the modules in one go"
+                  }
+                ]
+              },
+              "caption": "Journey map built from learner interviews and the problems noted in the Figma files"
+            },
+            {
+              "flows": [
+                {
+                  "label": "Before",
+                  "tone": "flow--before",
+                  "steps": [
+                    "Type a goal",
+                    [
+                      "Chat with mentor",
+                      "~3 questions"
+                    ],
+                    "Review draft",
+                    {
+                      "branch": [
+                        "Keep going",
+                        "Suggest changes"
+                      ]
+                    },
+                    "Draft 2…X",
+                    "!Make course",
+                    "!Write lessons",
+                    [
+                      "Open lesson",
+                      "after a long wait"
+                    ]
+                  ]
+                },
+                {
+                  "label": "After",
+                  "tone": "flow--after",
+                  "steps": [
+                    "Type a goal",
+                    [
+                      "Chat with mentor",
+                      "~3 questions"
+                    ],
+                    "Review draft",
+                    {
+                      "branch": [
+                        "Keep going",
+                        "Suggest changes"
+                      ]
+                    },
+                    "!Course skeleton",
+                    [
+                      "Module 1 written first",
+                      "~3 min"
+                    ],
+                    [
+                      "Start learning",
+                      "rest builds in background"
+                    ],
+                    [
+                      "Email",
+                      "when the course is ready"
+                    ]
+                  ]
+                }
+              ],
+              "caption": "Two manual steps removed. Learners start learning while the course finishes."
+            }
+          ]
+        },
+        {
+          "title": "Solution",
+          "blocks": [
+            {
+              "h": "Set a goal"
+            },
+            {
+              "p": "Learners add their background once, by uploading a CV or typing it in, then describe what they want to learn in plain language. The homepage suggests goals that build on what they already know, so nobody starts from a blank prompt."
+            },
+            {
+              "h": "A few questions shape the course"
+            },
+            {
+              "p": "Because learners want such different things, the mentor asks before it drafts: how much time they have each week, whether they prefer theory or hands-on practice, and how deep to go."
+            },
+            {
+              "devices": {
+                "desktop": [
+                  "grasp-pathways/dResponse.jpg",
+                  "Mentor response on desktop"
+                ],
+                "mobile": [
+                  [
+                    "grasp-pathways/mStart.jpg",
+                    "Homepage on mobile"
+                  ],
+                  [
+                    "grasp-pathways/mResponse.jpg",
+                    "Mentor response on mobile"
+                  ]
+                ]
+              },
+              "caption": "Desktop and mobile web"
+            },
+            {
+              "h": "Review the draft"
+            },
+            {
+              "p": "The draft opens beside the chat, so learners can read the course and talk about it in one place, then choose **Suggest changes** or **Keep going**."
+            },
+            {
+              "devices": {
+                "desktop": [
+                  "grasp-pathways/dDraft.jpg",
+                  "Course draft beside the chat on desktop"
+                ],
+                "mobile": [
+                  [
+                    "grasp-pathways/mDraft.jpg",
+                    "Course draft on mobile"
+                  ]
+                ]
+              }
+            },
+            {
+              "h": "Start learning in minutes"
+            },
+            {
+              "p": "Rather than generating everything before showing anything, the whole course structure appears straight away and Module 1 is written first, in about three minutes. The rest builds in the background, and an email arrives when it's ready."
+            },
+            {
+              "compare": {
+                "before": {
+                  "src": "grasp-pathways/dStart.jpg",
+                  "alt": "Before: nothing to see until the whole course was generated"
+                },
+                "after": {
+                  "src": "grasp-pathways/sk.jpg",
+                  "alt": "After: the full structure at once, with Module 1 ready first"
+                }
+              }
+            },
+            {
+              "steps": [
+                [
+                  "grasp-pathways/fHomeMob.jpg",
+                  "Set a goal",
+                  "Personalised suggestions under the prompt"
+                ],
+                [
+                  "grasp-pathways/fSkelLoadMob.jpg",
+                  "Structure appears",
+                  "A skeleton instead of a blank screen"
+                ],
+                [
+                  "grasp-pathways/fPrepMob.jpg",
+                  "Preparing your course",
+                  "The mentor says what's happening"
+                ],
+                [
+                  "grasp-pathways/fReadyChatMob.jpg",
+                  "First lesson ready",
+                  "A clear moment to start"
+                ],
+                [
+                  "grasp-pathways/fCourseMob.jpg",
+                  "Start Module 1",
+                  "Later modules keep building"
+                ]
+              ],
+              "caption": "The same generation flow on mobile, step by step"
+            },
+            {
+              "h": "Learn, with help when stuck"
+            },
+            {
+              "p": "Each lesson is a focused session of about an hour: an outcome and overview, specifics in short sections, curated resources with guidance on what to focus on, then an exercise to check understanding. When learners get stuck, a clear **Ask your mentor** button replaces the old unlabelled icon, and every exercise links to it."
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "grasp-pathways/lessonVideo.jpg",
+                  "Video resource with guidance on which minutes to watch"
+                ],
+                [
+                  "grasp-pathways/lessonReading.jpg",
+                  "Reading resource with source, reading time and guidance"
+                ]
+              ],
+              "caption": "Resources come with guidance: which minutes to watch, which section to read, and why"
+            },
+            {
+              "images": "one",
+              "items": [
+                [
+                  "grasp-pathways/lessonExercise.jpg",
+                  "Exercise with a free-text answer, Show hint and Discuss with mentor"
+                ]
+              ],
+              "caption": "Exercises check understanding, with a hint or the mentor if a learner gets stuck"
+            },
+            {
+              "compare": {
+                "before": {
+                  "src": "grasp-pathways/lb.jpg",
+                  "alt": "Before: an unlabelled chat icon in the corner"
+                },
+                "after": {
+                  "src": "grasp-pathways/la1.jpg",
+                  "alt": "After: a labelled button and a side panel that explains what to ask"
+                }
+              }
+            },
+            {
+              "devices": {
+                "desktop": [
+                  "grasp-pathways/fLessonDesk.jpg",
+                  "Lesson page with the mentor panel open on desktop"
+                ],
+                "mobile": [
+                  [
+                    "grasp-pathways/fLessonMob.jpg",
+                    "Lesson page on mobile, with the mentor one tap away"
+                  ]
+                ]
+              },
+              "caption": "The final lesson page on desktop and mobile"
+            }
+          ]
+        },
+        {
+          "title": "Results",
+          "blocks": [
+            {
+              "metrics": [
+                [
+                  "~3 min",
+                  "from goal to first lesson, instead of waiting for the whole course"
+                ],
+                [
+                  "1 in 3",
+                  "learners used Ask your mentor in their first week"
+                ]
+              ]
+            },
+            {
+              "p": "Pathways became Grasp's first consumer product to find product–market fit. Fewer learners dropped off while their course was building, and more went on to finish Module 1. We released it in stages, core flows first, so we could check each one met learners' needs before investing further."
+            }
+          ]
+        },
+        {
+          "title": "Reflection",
+          "blocks": [
+            {
+              "p": "**Design the wait, not just the result.** With AI, waiting is part of the product. Showing progress, giving an honest time estimate and letting people leave and come back matters as much as the speed of the model."
+            },
+            {
+              "p": "**Ask, don't guess.** The personas showed the same learner could want speed one month and depth the next. A few good questions up front made the course feel like theirs."
+            },
+            {
+              "p": "**What I'd do differently.** I'd measure the generation flow from day one. We had strong signals from interviews early on, but no baseline for drop-off, which makes the improvement harder to put a number on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "grasp-concepts",
+      "title": "Grasp Concepts: helping university students see what they don't know",
+      "summary": "Turning a 42-item concept list into a weekly path for students, with resources their lecturers trust. Piloted at Imperial College London, with UCL as a partner.",
+      "tags": [
+        "Higher education",
+        "Information architecture",
+        "Students & staff"
+      ],
+      "years": "2023 – 2026",
+      "meta_line": [
+        "Grasp",
+        "Web app & browser extension",
+        "Oct 2023 – Jun 2026",
+        "Product Designer (sole designer)"
+      ],
+      "cover": {
+        "desktop": "grasp-concepts/ui.jpg",
+        "mobile": [
+          "grasp-concepts/fConceptMob.jpg",
+          "grasp-concepts/fDashMob.jpg"
+        ],
+        "tone": "blue",
+        "chips": [
+          "Week 3 of 10 · 3 concepts",
+          "Professor recommended"
+        ]
+      },
+      "hero": {
+        "desktop": "grasp-concepts/ui.jpg",
+        "mobile": [
+          "grasp-concepts/fConceptMob.jpg",
+          "grasp-concepts/fDashMob.jpg"
+        ],
+        "tone": "blue",
+        "chips": [
+          "Week 3 of 10 · 3 concepts",
+          "Professor recommended"
+        ]
+      },
+      "metrics": [
+        [
+          "20–35%",
+          "of students on an Imperial module used it"
+        ],
+        [
+          "42 → 3",
+          "concepts shown at once"
+        ],
+        [
+          "2",
+          "partner universities"
+        ]
+      ],
+      "chapters": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "p": "Grasp Concepts turns a university module into a map of concepts. Each concept has a plain description, the prerequisite knowledge you need first, and the best video and text resources to learn it. It serves two groups: **students** working through a module, and the **lecturers** who teach it and recommend resources. I worked with academics at Imperial College London and UCL, Dr Konstantinos Gkoutzis and Prof. Elinor Jones, to turn complex academic material into something students could navigate on their own."
+            },
+            {
+              "problem": "Through student interviews and surveys, I found a fundamental challenge: learners struggled to recognise their own knowledge gaps and to know where to begin. The product didn't help. Students opened a module and saw a flat checklist of 42 concepts, 0 done, with resources hidden behind a button and nothing showing which concepts depended on which."
+            },
+            {
+              "outcomes": [
+                "During Imperial's 2024 Networks and Communications module, **20–35%** of students adopted the tool",
+                "Approximately **18%** were still using it three months later",
+                "The checklist went from 42 concepts at once to a weekly chunk of about 3",
+                "In an A/B test, leading with the description and collapsing prerequisites increased resource opens by **12%**"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Role & constraints",
+          "blocks": [
+            {
+              "p": "As the sole product designer, I partnered with university professors to translate their expertise into intuitive user journeys based on structured prerequisite concept mapping. I designed the information architecture, the concept page, the resource experience, the sidebar and the product tour, through to dev handoff and build review, working with the founder and engineers in short delivery cycles."
+            },
+            {
+              "h": "How I worked"
+            },
+            {
+              "cards": [
+                [
+                  "Academic partners",
+                  "I worked with academics at Imperial and UCL to understand how a module is taught, where students get stuck, and what lecturers need to stay in control of content."
+                ],
+                [
+                  "Qualitative and quantitative evidence",
+                  "I combined student interviews and surveys with usage data from the pilot, so decisions rested on more than one signal."
+                ],
+                [
+                  "Artefacts that bring people along",
+                  "I used information architecture maps, journey maps and interactive prototypes to align academics, the founder and engineers around student needs."
+                ],
+                [
+                  "Agile, product-led delivery",
+                  "I prototyped early, released in short cycles, and reviewed builds against the designs before they reached students."
+                ]
+              ]
+            },
+            {
+              "stack": [
+                {
+                  "label": "Users",
+                  "items": [
+                    [
+                      "Students",
+                      "Learn concepts, fill gaps, track progress",
+                      "Primary"
+                    ],
+                    [
+                      "Lecturers",
+                      "Curate concepts and recommend resources"
+                    ]
+                  ]
+                },
+                {
+                  "label": "Surfaces",
+                  "items": [
+                    [
+                      "Web app",
+                      "Concept pages and module checklist"
+                    ],
+                    [
+                      "Browser extension",
+                      "Grasp beside the university's own materials"
+                    ]
+                  ]
+                },
+                {
+                  "label": "Partners",
+                  "items": [
+                    [
+                      "Imperial College London",
+                      "Dr Konstantinos Gkoutzis"
+                    ],
+                    [
+                      "UCL",
+                      "Prof. Elinor Jones"
+                    ]
+                  ]
+                }
+              ],
+              "caption": "Two audiences, two surfaces, two academic partners"
+            },
+            {
+              "list": [
+                "**Content comes from real modules**, so the structure has to survive messy lecture material.",
+                "**Resources come from the open web**, so students need signals to trust them.",
+                "**Lecturers stay in charge**: recommendations and descriptions are theirs."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discovery",
+          "blocks": [
+            {
+              "h": "Two audiences, one structure"
+            },
+            {
+              "p": "I started by mapping the information architecture for each audience. Students need to move through a module week by week; lecturers need to curate concepts, write descriptions and recommend resources. Mapping both side by side showed where their needs met: the concept page."
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "grasp-concepts/ia-students.jpg",
+                  "Information architecture for students"
+                ],
+                [
+                  "grasp-concepts/ia-lecturers.jpg",
+                  "Information architecture for lecturers"
+                ]
+              ],
+              "caption": "IA maps for students and lecturers, used to agree scope with our academic partners"
+            },
+            {
+              "h": "A student's week, mapped"
+            },
+            {
+              "p": "I mapped a typical module week from the student's side, using what came out of interviews and surveys. Confidence dropped twice: when the whole module landed at once, and when a student had to judge an unfamiliar resource."
+            },
+            {
+              "journey": {
+                "persona": "Archetype: a second-year computing student.",
+                "goal": "Wants to keep up with this week's lectures without drowning in material.",
+                "stages": [
+                  {
+                    "name": "Open the module",
+                    "doing": "Opens Grasp before a lecture",
+                    "thinking": "Where do I even start?",
+                    "feeling": -2,
+                    "pain": "A checklist of 42 concepts, 0 done",
+                    "opportunity": "One week at a time: about 3 concepts"
+                  },
+                  {
+                    "name": "Pick a concept",
+                    "doing": "Chooses the next concept in the week",
+                    "thinking": "OK, this is manageable",
+                    "feeling": 1,
+                    "pain": "No sense of order or progress",
+                    "opportunity": "Weekly progress bar and concept checklist"
+                  },
+                  {
+                    "name": "Understand it",
+                    "doing": "Reads the description and checks prerequisites",
+                    "thinking": "Do I know enough to follow this?",
+                    "feeling": 0,
+                    "pain": "Prerequisite chains led down rabbit holes",
+                    "opportunity": "Description first, prerequisites collapsed"
+                  },
+                  {
+                    "name": "Choose a resource",
+                    "doing": "Scans videos and articles",
+                    "thinking": "Which of these can I trust?",
+                    "feeling": -1,
+                    "pain": "Open-web resources with no signals",
+                    "opportunity": "Source, format, length and a lecturer-recommended badge"
+                  },
+                  {
+                    "name": "Learn",
+                    "doing": "Watches a video inside Grasp",
+                    "thinking": "I just need the bit about DNS records",
+                    "feeling": 1,
+                    "pain": "Leaving Grasp to watch, losing their place",
+                    "opportunity": "Resource viewer with transcript alongside"
+                  },
+                  {
+                    "name": "Move on",
+                    "doing": "Marks the concept as known",
+                    "thinking": "One down, two to go this week",
+                    "feeling": 2,
+                    "pain": "Completion felt underwhelming",
+                    "opportunity": "Clear progress, and a quiz to check understanding"
+                  }
+                ]
+              },
+              "caption": "Student journey for one module week"
+            },
+            {
+              "h": "A checklist that started at 0/42"
+            },
+            {
+              "p": "The production build (October 2024) listed every concept in the module at once. Resources sat behind an \"Explore key resources\" button, below the fold. Students had no starting point and no sense of an end."
+            },
+            {
+              "images": "one",
+              "items": [
+                [
+                  "grasp-concepts/cur1.jpg",
+                  "October 2024 build: 42-concept checklist and hidden resources"
+                ]
+              ],
+              "caption": "The October 2024 build"
+            },
+            {
+              "h": "What does a student need to trust a resource?"
+            },
+            {
+              "p": "Before designing resource cards, I listed the questions a student asks in the second before they click:"
+            },
+            {
+              "table": {
+                "head": [
+                  "Question",
+                  "What answers it"
+                ],
+                "rows": [
+                  [
+                    "What is it about?",
+                    "Title and thumbnail"
+                  ],
+                  [
+                    "Can I trust it?",
+                    "Lecturer-recommended badge, views or rating"
+                  ],
+                  [
+                    "What is it?",
+                    "Icon, source and format"
+                  ],
+                  [
+                    "Where is it from?",
+                    "Source name and icon"
+                  ],
+                  [
+                    "How long will it take?",
+                    "Duration and key moments"
+                  ],
+                  [
+                    "What will I have to do?",
+                    "A short preview or description"
+                  ]
+                ]
+              }
+            },
+            {
+              "h": "Trade-offs we debated"
+            },
+            {
+              "table": {
+                "head": [
+                  "Idea",
+                  "For",
+                  "Against"
+                ],
+                "rows": [
+                  [
+                    "Marking a parent concept as known also marks its children",
+                    "Learners can quickly mark lots of concepts",
+                    "They can falsely mark concepts as known, much faster than before"
+                  ],
+                  [
+                    "Numbering the concept checklist",
+                    "A visual guide to work through in order",
+                    "Imposes a linear flow that may not suit every learner"
+                  ]
+                ]
+              }
+            },
+            {
+              "h": "The prerequisite rabbit hole"
+            },
+            {
+              "p": "Prerequisites are powerful, but each one has its own prerequisites, and students could fall down a chain and never come back. We explored ways to limit how much was shown, and ran an A/B test on how prominent the description should be and where prerequisites should sit. The version with the description first and prerequisites collapsed led to **12%** more resource opens, so we shipped it."
+            },
+            {
+              "flows": [
+                {
+                  "label": "Learning one concept",
+                  "tone": "flow--after",
+                  "steps": [
+                    "Open module week",
+                    "Concept checklist",
+                    "!Concept page",
+                    {
+                      "branch": [
+                        "Read description",
+                        "Check prerequisites"
+                      ]
+                    },
+                    "Learn from a resource",
+                    "!Mark as known",
+                    "Next concept"
+                  ]
+                }
+              ],
+              "caption": "The core loop: one concept at a time, with a way back"
+            }
+          ]
+        },
+        {
+          "title": "Solution",
+          "blocks": [
+            {
+              "h": "A week at a time"
+            },
+            {
+              "p": "Drawing on cognitive load theory, I used chunking and progressive disclosure to limit how many concepts students saw at once. The checklist now shows one week of a ten-week module, with progress for that week only, and the concept page leads with a short description, then prerequisites, then resources, all on one screen."
+            },
+            {
+              "compare": {
+                "before": {
+                  "src": "grasp-concepts/cur1.jpg",
+                  "alt": "Before: 42 concepts, resources hidden"
+                },
+                "after": {
+                  "src": "grasp-concepts/ui.jpg",
+                  "alt": "After: a weekly checklist of 3, resources in view"
+                }
+              }
+            },
+            {
+              "h": "Resource cards that earn trust"
+            },
+            {
+              "p": "Every card answers the trust questions at a glance: source, format, title, and a Recommended badge when the lecturer has picked it. A Professor recommended toggle filters to the lecturer's picks."
+            },
+            {
+              "images": "one",
+              "items": [
+                [
+                  "grasp-concepts/newConcept.jpg",
+                  "Concept page with resource cards"
+                ]
+              ]
+            },
+            {
+              "h": "Learn without leaving"
+            },
+            {
+              "p": "Resources open inside Grasp with the transcript alongside, so students can skim, jump to the moment that matters, and return to the concept."
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "grasp-concepts/openedRes.jpg",
+                  "Opened resource"
+                ],
+                [
+                  "grasp-concepts/transcript.jpg",
+                  "Transcript expanded"
+                ]
+              ]
+            },
+            {
+              "h": "A clearer sidebar"
+            },
+            {
+              "p": "The sidebar was redesigned on Grasp's shadcn/ui-based design system, with separate menus for students and lecturers and room for search. New patterns such as the resource card and weekly checklist were designed as reusable components, so they stayed consistent across the web app and the browser extension."
+            },
+            {
+              "compare": {
+                "before": {
+                  "src": "grasp-concepts/sideBefore.jpg",
+                  "alt": "Before: sidebar in production",
+                  "phone": true
+                },
+                "after": {
+                  "src": "grasp-concepts/sideAfter.jpg",
+                  "alt": "After: redesigned sidebar",
+                  "phone": true
+                }
+              }
+            },
+            {
+              "h": "Lecturers in control"
+            },
+            {
+              "p": "Lecturers are users too. In edit mode they reorganise a module into sections, add concepts with a search command, and save or discard changes, with a confirmation and a toast so nothing changes for students by accident."
+            },
+            {
+              "images": "one",
+              "items": [
+                [
+                  "grasp-concepts/fTutorEdit.jpg",
+                  "Lecturer edit mode: sections, concepts and save controls in the sidebar"
+                ]
+              ],
+              "caption": "Edit mode for lecturers, shown for an Imperial module"
+            },
+            {
+              "swimlanes": [
+                {
+                  "stage": "Lecturer",
+                  "steps": [
+                    ">View mode",
+                    "Edit mode",
+                    [
+                      "Add a section",
+                      "title the cluster"
+                    ],
+                    [
+                      "Add concepts",
+                      "search command"
+                    ],
+                    "?Save changes?",
+                    {
+                      "branch": [
+                        "Save: updating…",
+                        "Discard: confirm"
+                      ]
+                    },
+                    "!Toast confirms the change"
+                  ]
+                },
+                {
+                  "stage": "Student",
+                  "steps": [
+                    "Sees the updated week",
+                    ">Learns from the new structure"
+                  ]
+                }
+              ],
+              "caption": "Lecturer flow for editing a module, from the tutor-mode prototype"
+            },
+            {
+              "h": "Checking understanding"
+            },
+            {
+              "p": "Marking a concept as known is a self-report. I explored a short quiz that students can open from the concept page: pick topics, answer a few questions, and see results with feedback on anything they got wrong."
+            },
+            {
+              "images": "one",
+              "items": [
+                [
+                  "grasp-concepts/fQuiz.jpg",
+                  "Test your knowledge quiz over the concept page"
+                ]
+              ],
+              "caption": "Quiz exploration: one question at a time, with clear progress"
+            },
+            {
+              "h": "Getting started"
+            },
+            {
+              "p": "A short product tour walks new students through the core actions: navigating the week, checking prerequisites, using resources and emailing the lecturer."
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "grasp-concepts/navWeek.jpg",
+                  "Navigate the module week"
+                ],
+                [
+                  "grasp-concepts/prereq.jpg",
+                  "View prerequisites"
+                ],
+                [
+                  "grasp-concepts/resources.jpg",
+                  "Dive into top resources"
+                ],
+                [
+                  "grasp-concepts/email.jpg",
+                  "Email the lecturer"
+                ]
+              ]
+            },
+            {
+              "h": "Accessible and inclusive by design"
+            },
+            {
+              "p": "Students on a module have different needs: some have English as a second language, some learn better by reading than watching, some study on a phone between lectures. I worked towards WCAG 2.2 AA from the start rather than checking at the end:"
+            },
+            {
+              "table": {
+                "head": [
+                  "Decision",
+                  "Who it helps",
+                  "WCAG 2.2"
+                ],
+                "rows": [
+                  [
+                    "Transcripts open beside every video resource",
+                    "Deaf and hard-of-hearing students, non-native speakers, anyone who prefers to skim",
+                    "1.2 Time-based media"
+                  ],
+                  [
+                    "Recommended resources are labelled in text, not just colour",
+                    "Colour-blind students and screen-reader users",
+                    "1.4.1 Use of colour"
+                  ],
+                  [
+                    "One week at a time, with plain-language descriptions first",
+                    "Students who are overwhelmed by long lists, including neurodivergent learners",
+                    "Beyond AA: W3C cognitive accessibility guidance (COGA)"
+                  ],
+                  [
+                    "Consistent navigation between the web app and extension",
+                    "Everyone, especially keyboard and screen-reader users",
+                    "3.2.3 Consistent navigation"
+                  ]
+                ]
+              }
+            },
+            {
+              "h": "On mobile"
+            },
+            {
+              "p": "Concepts started on desktop and in the browser extension. I explored how it works on a phone between lectures: a student dashboard that groups modules by university, and a concept page where the description, prerequisites and resources stack in reading order."
+            },
+            {
+              "devices": {
+                "desktop": [
+                  "grasp-concepts/ui.jpg",
+                  "Concept page on desktop"
+                ],
+                "mobile": [
+                  [
+                    "grasp-concepts/fDashMob.jpg",
+                    "Student dashboard on mobile, modules grouped by university"
+                  ],
+                  [
+                    "grasp-concepts/fConceptMob.jpg",
+                    "Concept page on mobile"
+                  ]
+                ]
+              },
+              "caption": "Mobile exploration: dashboard and concept page"
+            }
+          ]
+        },
+        {
+          "title": "Results",
+          "blocks": [
+            {
+              "metrics": [
+                [
+                  "20–35%",
+                  "of students on Imperial's 2024 Networks and Communications module adopted the tool"
+                ],
+                [
+                  "~18%",
+                  "were still using it three months later"
+                ],
+                [
+                  "+12%",
+                  "resource opens in the A/B test"
+                ],
+                [
+                  "42 → 3",
+                  "concepts shown at once"
+                ]
+              ]
+            },
+            {
+              "p": "During Imperial's 2024 Networks and Communications module, 20–35% of students adopted Grasp Concepts, and approximately 18% were still using it three months later. For a tool students chose to use alongside their course, that continued use was the signal we cared about most. Students said the weekly view made the module feel manageable, and that seeing which resources the lecturer recommended saved them time searching."
+            }
+          ]
+        },
+        {
+          "title": "Reflection",
+          "blocks": [
+            {
+              "p": "**Less is more for learners.** Showing all 42 concepts at once was accurate but overwhelming. Chunking by week didn't remove any content. It changed where students started, and that was enough to get them moving."
+            },
+            {
+              "p": "**Trust is a design problem.** Students didn't distrust the content; they distrusted not knowing where it came from. Source, format, length and a lecturer's recommendation answered most of their questions before they clicked."
+            },
+            {
+              "p": "**Staff are users too.** Lecturers weren't just stakeholders signing off designs; they had their own journey. Designing for both groups, and showing each how the other would experience the product, is what made the partnership work."
+            },
+            {
+              "p": "**What I'd do differently.** I'd bring lecturers into testing earlier. They were our partners on content, and watching students use the product would have shaped how they wrote descriptions and chose recommendations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tutorful-onboarding",
+      "title": "Tutor onboarding that feels shorter than it is",
+      "summary": "Moving a long, compliance-heavy sign-up from mobile web into a guided app wizard, then testing it with tutors before launch.",
+      "tags": [
+        "Mobile",
+        "Usability testing",
+        "Onboarding"
+      ],
+      "years": "2022 – 2023",
+      "meta_line": [
+        "Tutorful",
+        "iOS & Android",
+        "Aug 2022 – Sep 2023",
+        "Product Designer"
+      ],
+      "cover": {
+        "desktop": "tutorful-onboarding/handoffQR.jpg",
+        "mobile": [
+          "tutorful-onboarding/fPrimerAbout.jpg",
+          "tutorful-onboarding/fPrimerStandout.jpg"
+        ],
+        "chips": [
+          "+12% onboarding completion",
+          "Scan to finish in the app"
+        ]
+      },
+      "hero": {
+        "desktop": "tutorful-onboarding/handoffQR.jpg",
+        "mobile": [
+          "tutorful-onboarding/fPrimerAbout.jpg",
+          "tutorful-onboarding/fPrimerStandout.jpg"
+        ],
+        "chips": [
+          "+12% onboarding completion",
+          "Scan to finish in the app"
+        ]
+      },
+      "metrics": [
+        [
+          "+12%",
+          "onboarding completion"
+        ],
+        [
+          "50+",
+          "observations from 5 tutors"
+        ],
+        [
+          "4 of 5",
+          "major usability issues resolved"
+        ]
+      ],
+      "chapters": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "p": "Tutorful is a UK tutoring marketplace. Before a tutor can teach, Tutorful needs their ID, background check, qualifications, subjects, rates, availability and a profile. Tutors were dropping out of app onboarding before completing sign-up. Working with the Product Manager, I set out to remove unnecessary steps and reduce friction."
+            },
+            {
+              "problem": "Tutors applied through a long mobile website with three competing calls to action, three different button colours, no progress indicator and an overcrowded profile page. People couldn't tell how far they had to go, or what they'd need."
+            },
+            {
+              "outcomes": [
+                "Onboarding moved into the iOS and Android apps as a step-by-step wizard",
+                "Eight usability issues caught in the staging build before formal testing",
+                "Five think-aloud sessions, 50+ observations, turned into a severity-ranked list",
+                "Four of five major usability issues resolved, contributing to a **12%** increase in onboarding completion"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Role & constraints",
+          "blocks": [
+            {
+              "p": "I took the work from sketches and wireframes through to tested, high-fidelity Figma prototypes. I audited the existing web and mobile journeys, analysed competitor approaches, designed the wizard, wrote the copy for the primers, ran usability testing and reviewed builds with engineering. I worked closely with Katie Tynan (Product Manager) and the iOS and Android engineers."
+            },
+            {
+              "devices": {
+                "desktop": [
+                  "tutorful-onboarding/handoff.jpg",
+                  "Website hand-off to the app after sign-up"
+                ],
+                "mobile": [
+                  [
+                    "tutorful-onboarding/primer1.jpg",
+                    "First screen in the app"
+                  ]
+                ]
+              },
+              "caption": "Tutors sign up on the web, then finish onboarding in the app"
+            },
+            {
+              "list": [
+                "**Compliance can't be skipped**: identity verification and background checks are required.",
+                "**Familiar, not new**: we reused the Tutorful design system and its principles (Crafted, Human, Familiar, Simple).",
+                "**Two platforms**: the same flow had to work on iOS and Android."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discovery",
+          "blocks": [
+            {
+              "p": "I audited the mobile web onboarding (24 January 2023) and the Android tutor app (31 January 2023), annotating every screen, and looked at how competitors handled the same steps."
+            },
+            {
+              "images": "phones",
+              "items": [
+                [
+                  "tutorful-onboarding/auditBecome.jpg",
+                  "Become a tutor"
+                ],
+                [
+                  "tutorful-onboarding/auditSignup.jpg",
+                  "Sign up"
+                ],
+                [
+                  "tutorful-onboarding/auditProfile.jpg",
+                  "Profile"
+                ],
+                [
+                  "tutorful-onboarding/auditTagline.jpg",
+                  "Profile tagline"
+                ]
+              ],
+              "caption": "The mobile web onboarding before the redesign"
+            },
+            {
+              "h": "Competing calls to action"
+            },
+            {
+              "p": "The landing page had three ways to start: two \"Start teaching\" buttons above the fold and a \"Become a tutor\" button halfway down. The layout broke in places."
+            },
+            {
+              "h": "No sense of progress"
+            },
+            {
+              "p": "Nothing told tutors how many steps were left. The profile page mixed tabs, a referral banner and the Submit button in the same crowded space."
+            },
+            {
+              "h": "Inconsistent UI"
+            },
+            {
+              "p": "By the sign-up screen, tutors had already seen a third button colour. Small inconsistencies made the product feel less trustworthy, at the moment we were asking for passport details."
+            },
+            {
+              "h": "A tutor's journey, mapped"
+            },
+            {
+              "p": "I brought the audit and what tutors told us together into one journey. The low point came exactly where we needed the most trust: asking for passport details with no explanation of why."
+            },
+            {
+              "journey": {
+                "persona": "Archetype: a prospective tutor.",
+                "goal": "Wants to start earning from tutoring without a long, confusing sign-up.",
+                "stages": [
+                  {
+                    "name": "Apply",
+                    "doing": "Lands on Become a tutor",
+                    "thinking": "Is this worth my time?",
+                    "feeling": 1,
+                    "pain": "Three competing calls to action, and a layout that breaks",
+                    "opportunity": "One clear start, with a Must haves checklist up front"
+                  },
+                  {
+                    "name": "Sign up",
+                    "doing": "Creates an account",
+                    "thinking": "Which button am I meant to press?",
+                    "feeling": 0,
+                    "pain": "Three different button colours by sign-up",
+                    "opportunity": "One consistent design system"
+                  },
+                  {
+                    "name": "Verify ID",
+                    "doing": "Uploads ID and starts a background check",
+                    "thinking": "Why do they need my passport?",
+                    "feeling": -2,
+                    "pain": "Compliance steps with no explanation",
+                    "opportunity": "Primer screens explaining why, and what you'll need"
+                  },
+                  {
+                    "name": "Set up teaching",
+                    "doing": "Adds availability, location and rates",
+                    "thinking": "How much is left?",
+                    "feeling": -1,
+                    "pain": "No progress indicator",
+                    "opportunity": "Short stages with clear progress"
+                  },
+                  {
+                    "name": "Profile",
+                    "doing": "Adds subjects, qualifications and a bio",
+                    "thinking": "This bio is taking ages",
+                    "feeling": -1,
+                    "pain": "A crowded profile page mixing tabs, banners and Submit",
+                    "opportunity": "Profile split into steps; bio can be finished while waiting"
+                  },
+                  {
+                    "name": "Approval",
+                    "doing": "Submits and waits",
+                    "thinking": "Is that it? What happens now?",
+                    "feeling": 1,
+                    "pain": "No clear next step at the end",
+                    "opportunity": "A clear what-happens-next screen and app handoff"
+                  }
+                ]
+              },
+              "caption": "Built from the audit of the existing flow and usability testing with prospective tutors"
+            }
+          ]
+        },
+        {
+          "title": "Solution",
+          "blocks": [
+            {
+              "h": "One wizard, clear stages"
+            },
+            {
+              "p": "I broke onboarding into short steps, grouped into stages, each introduced by a primer screen that explains what's coming and what you'll need."
+            },
+            {
+              "swimlanes": [
+                {
+                  "stage": "Getting started",
+                  "steps": [
+                    ">Must haves",
+                    "Sign up",
+                    "!Primer: Hello",
+                    "Identity & background checks"
+                  ]
+                },
+                {
+                  "stage": "Teaching",
+                  "steps": [
+                    "Availability",
+                    "Tutoring location",
+                    "Home address",
+                    "!Primer: Money",
+                    "Hourly rate"
+                  ]
+                },
+                {
+                  "stage": "About you",
+                  "steps": [
+                    "!Primer: About you",
+                    "Subjects",
+                    "Qualifications",
+                    "Qualified teacher status"
+                  ]
+                },
+                {
+                  "stage": "Stand out",
+                  "steps": [
+                    "!Primer: Stand out",
+                    "Profile & bio",
+                    ">Get ready for success"
+                  ]
+                }
+              ],
+              "caption": "The onboarding wizard in four stages. Primers (highlighted) open each one."
+            },
+            {
+              "compare": {
+                "before": {
+                  "src": "tutorful-onboarding/auditBecome.jpg",
+                  "alt": "Before: mobile web, three calls to action",
+                  "phone": true
+                },
+                "after": {
+                  "src": "tutorful-onboarding/mustHaves.jpg",
+                  "alt": "After: one clear first step in the app",
+                  "phone": true
+                }
+              }
+            },
+            {
+              "h": "Primers set expectations"
+            },
+            {
+              "p": "Before each stage, a primer tells tutors what it's for and what they'll need, in Tutorful's warm, plain voice. \"It should take about 15 minutes. We'll save your progress as you go.\""
+            },
+            {
+              "images": "phones",
+              "items": [
+                [
+                  "tutorful-onboarding/primer1.jpg",
+                  "Primer: Hello"
+                ],
+                [
+                  "tutorful-onboarding/primerPay.jpg",
+                  "Primer: Let's talk about money"
+                ],
+                [
+                  "tutorful-onboarding/primerAbout.jpg",
+                  "Primer: Tell us about you"
+                ],
+                [
+                  "tutorful-onboarding/profile.jpg",
+                  "Primer: Make your profile stand out"
+                ]
+              ]
+            },
+            {
+              "h": "Testing before launch"
+            },
+            {
+              "p": "I ran think-aloud usability sessions with five prospective tutors on the staging app, followed by a short survey, capturing over 50 observations. I coded each one against four usability components (23 learnability, 20 satisfaction and 9 efficiency issues, plus errors), then turned them into a severity-ranked list. With the Product Manager and engineers, I prioritised changes by user impact and technical feasibility."
+            },
+            {
+              "table": {
+                "head": [
+                  "What we found",
+                  "What we changed"
+                ],
+                "rows": [
+                  [
+                    "80% struggled to scroll the identity verification page",
+                    "Split it into two screens with clearer headers and a summary of details already entered"
+                  ],
+                  [
+                    "100% felt stuck at the final screen",
+                    "Added a message about what happens next, plus actions for unfinished steps"
+                  ],
+                  [
+                    "60% saw cut-off copy on the very first screen",
+                    "Logged with engineers and fixed"
+                  ],
+                  [
+                    "100% found the bio step slow",
+                    "Recommended finishing the bio while waiting for approval"
+                  ],
+                  [
+                    "40% weren't sure tutoring-location cards were tappable",
+                    "Added selection affordances"
+                  ]
+                ]
+              }
+            },
+            {
+              "h": "Design QA with engineering"
+            },
+            {
+              "p": "Before formal testing, I reviewed the staging build with engineers and identified eight usability issues, each logged with the bug and the expected behaviour. Two examples: people kept tapping a disabled Next button, so we hid it and added a status banner; after an upload, Delete became a tertiary button so Next stayed the main action."
+            },
+            {
+              "images": "one",
+              "items": [
+                [
+                  "tutorful-onboarding/testing.jpg",
+                  "A bug report from design QA"
+                ]
+              ],
+              "caption": "One of eight design QA reports shared with engineering"
+            }
+          ]
+        },
+        {
+          "title": "Results",
+          "blocks": [
+            {
+              "metrics": [
+                [
+                  "+12%",
+                  "increase in onboarding completion"
+                ],
+                [
+                  "4 of 5",
+                  "major usability issues resolved"
+                ],
+                [
+                  "8",
+                  "issues caught in the staging build before testing"
+                ]
+              ]
+            },
+            {
+              "p": "Improvements included simplifying identity verification, clarifying navigation and providing clearer next steps. Four of five major usability issues were resolved, alongside a substantial reduction in support enquiries from new tutors. Together, the changes contributed to a 12% increase in onboarding completion. Tutors also reached a live profile faster, because they knew which documents to have ready before they started."
+            }
+          ]
+        },
+        {
+          "title": "Reflection",
+          "blocks": [
+            {
+              "p": "**Test the build, not just the prototype.** Reviewing the staging app caught eight issues that never showed up in Figma, from spacing to keyboard behaviour and text cut off on smaller Android screens. That's where a lot of the polish happened."
+            },
+            {
+              "p": "**Expectations beat shortcuts.** We couldn't remove the compliance steps, so we explained them. Primer screens telling tutors what was coming and what they'd need made the same number of steps feel shorter."
+            },
+            {
+              "p": "**What I'd do differently.** I'd test with tutors earlier, on prototypes rather than only on staging, so bigger structural issues could be fixed before build."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tutorful-instant-book",
+      "title": "Weekly hours: making Instant Book something students can rely on",
+      "summary": "Giving tutors control over their availability and capacity, so students stop booking lessons that get cancelled.",
+      "tags": [
+        "Marketplace",
+        "Mobile",
+        "UX copy"
+      ],
+      "years": "2022 – 2023",
+      "meta_line": [
+        "Tutorful",
+        "iOS & Android",
+        "Aug 2022 – Sep 2023",
+        "Product Designer"
+      ],
+      "cover": {
+        "phones": [
+          "tutorful-instant-book/andOverview.jpg",
+          "tutorful-instant-book/availability.jpg",
+          "tutorful-instant-book/weekly.jpg"
+        ],
+        "tone": "green",
+        "chips": [
+          "37% of hybrid tutors adopted it",
+          "Set your weekly hours"
+        ]
+      },
+      "hero": {
+        "phones": [
+          "tutorful-instant-book/andOverview.jpg",
+          "tutorful-instant-book/availability.jpg",
+          "tutorful-instant-book/weekly.jpg"
+        ],
+        "tone": "green",
+        "chips": [
+          "37% of hybrid tutors adopted it",
+          "Set your weekly hours"
+        ]
+      },
+      "metrics": [
+        [
+          "−15%",
+          "Instant Book cancellations"
+        ],
+        [
+          "2 in 3",
+          "new tutors set weekly hours"
+        ],
+        [
+          "37%",
+          "of hybrid tutors adopted capacity controls"
+        ]
+      ],
+      "chapters": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "p": "Instant Book lets a student book a lesson straight away, without waiting for the tutor to accept. It works well when the tutor is available. When they aren't, the lesson is cancelled, the student is let down, and Tutorful loses revenue. Working with the Product Manager and engineers, I explored how capturing tutors' availability and introducing capacity controls could give tutors more control while reducing cancellations."
+            },
+            {
+              "problem": "Instant Book cancellations were being caused by tutors who weren't available for the slots students booked. Hybrid tutors had a related problem: they had limited control over in-person demand without switching off their availability altogether."
+            },
+            {
+              "cards": [
+                [
+                  "Hypothesis",
+                  "If tutors set their own weekly teaching hours, Instant Book cancellations will fall."
+                ],
+                [
+                  "User story",
+                  "As a tutor, I want to set the hours I teach per week, so I have enough work while keeping my flexibility."
+                ]
+              ]
+            },
+            {
+              "outcomes": [
+                "Weekly availability became a step in the new onboarding wizard",
+                "Instant Book cancellations fell by **15%** in the three months after launch",
+                "About **two in three** new tutors set their weekly hours during onboarding",
+                "An in-person lesson capacity feature let tutors manage demand and automatically disappear from search results once they reached their limit",
+                "Within two months, **37%** of hybrid tutors had adopted it"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Role & constraints",
+          "blocks": [
+            {
+              "p": "I did the research, UX/UI and UX copy, working with Katie Tynan (Product Manager) and the iOS and Android engineers. The brief asked for two or three key screens for existing tutors, two or three for onboarding, and ideas to encourage tutors to offer more hours."
+            },
+            {
+              "list": [
+                "**Tutors value flexibility.** Asking for availability can't feel like a contract.",
+                "**Two audiences**: new tutors in onboarding, and existing tutors who had never set hours.",
+                "**Business goal**: more reliable Instant Book, fewer cancellations."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discovery",
+          "blocks": [
+            {
+              "h": "How availability worked before"
+            },
+            {
+              "p": "I mapped the existing Android availability flow (1 Feb 2023): an overview, then adding a slot, selecting days and picking times, one slot at a time."
+            },
+            {
+              "images": "phones",
+              "items": [
+                [
+                  "tutorful-instant-book/andOverview.jpg",
+                  "Availability overview"
+                ],
+                [
+                  "tutorful-instant-book/andAddSlot.jpg",
+                  "Add a slot"
+                ],
+                [
+                  "tutorful-instant-book/andDays.jpg",
+                  "Select days"
+                ],
+                [
+                  "tutorful-instant-book/andTime.jpg",
+                  "Pick a time"
+                ]
+              ],
+              "caption": "The existing Android availability flow"
+            },
+            {
+              "h": "What good availability design looks like"
+            },
+            {
+              "p": "I reviewed calendar and scheduling apps and set principles for the new flow:"
+            },
+            {
+              "list": [
+                "Days across the top, hours down the side, so the week reads at a glance.",
+                "Strong colour for selected slots.",
+                "Only the information tutors need to finish the task.",
+                "Limit the actions: a simple weekly picker makes tapping slots less fiddly."
+              ]
+            },
+            {
+              "flows": [
+                {
+                  "label": "Before",
+                  "tone": "flow--before",
+                  "steps": [
+                    "Student instant-books",
+                    "Tutor isn't available",
+                    "!Lesson cancelled",
+                    "Student let down"
+                  ]
+                },
+                {
+                  "label": "After",
+                  "tone": "flow--after",
+                  "steps": [
+                    "!Tutor sets weekly hours",
+                    "Instant Book shows real availability",
+                    "Student books",
+                    "Lesson happens"
+                  ]
+                }
+              ],
+              "caption": "The hypothesis as a flow"
+            }
+          ]
+        },
+        {
+          "title": "Solution",
+          "blocks": [
+            {
+              "h": "Availability as part of onboarding"
+            },
+            {
+              "p": "I made recurring weekly availability a step in the onboarding wizard, before a tutor's profile goes live, so Instant Book starts from real data rather than assumptions."
+            },
+            {
+              "compare": {
+                "before": {
+                  "src": "tutorful-instant-book/andOverview.jpg",
+                  "alt": "Before: availability set slot by slot in the Android app",
+                  "phone": true
+                },
+                "after": {
+                  "src": "tutorful-instant-book/availability.jpg",
+                  "alt": "After: availability set during onboarding",
+                  "phone": true
+                }
+              }
+            },
+            {
+              "h": "Weekly hours"
+            },
+            {
+              "p": "A dedicated screen asks how many hours a week tutors want to teach, with quick options from 5 to 40+ rather than a free-text field. The copy explains the benefit in tutors' terms: setting hours helps students book with confidence, and it can be changed at any time."
+            },
+            {
+              "images": "phones",
+              "items": [
+                [
+                  "tutorful-instant-book/availability.jpg",
+                  "Availability step"
+                ],
+                [
+                  "tutorful-instant-book/weekly.jpg",
+                  "Weekly hours in the staging build"
+                ]
+              ]
+            },
+            {
+              "h": "Capacity for hybrid tutors"
+            },
+            {
+              "p": "For tutors teaching both online and in person, I designed an in-person lesson capacity feature. Tutors set a limit, and once they reach it they automatically disappear from in-person search results, without switching off their availability altogether."
+            },
+            {
+              "swimlanes": [
+                {
+                  "stage": "Tutor",
+                  "steps": [
+                    ">Sets an in-person limit",
+                    "Teaches booked lessons",
+                    "Reaches the limit"
+                  ]
+                },
+                {
+                  "stage": "Tutorful",
+                  "steps": [
+                    "Counts in-person bookings",
+                    "?Limit reached?",
+                    {
+                      "branch": [
+                        "No: stays in search",
+                        "Yes: hidden from in-person search"
+                      ]
+                    },
+                    "!Still available online"
+                  ]
+                },
+                {
+                  "stage": "Student",
+                  "steps": [
+                    "Searches for a tutor",
+                    "Only sees tutors with capacity",
+                    "Books",
+                    ">Lesson happens"
+                  ]
+                }
+              ],
+              "caption": "How capacity controls work across tutor, platform and student"
+            }
+          ]
+        },
+        {
+          "title": "Results",
+          "blocks": [
+            {
+              "metrics": [
+                [
+                  "−15%",
+                  "Instant Book cancellations"
+                ],
+                [
+                  "2 in 3",
+                  "new tutors set weekly hours"
+                ],
+                [
+                  "37%",
+                  "of hybrid tutors adopted the capacity feature within two months"
+                ]
+              ]
+            },
+            {
+              "p": "Results compare the three months after launch with the three months before. The weekly-hours step was optional, so tutors who weren't ready to commit could skip it and set their hours later. Within two months, 37% of hybrid tutors had adopted the in-person capacity feature, giving them control over demand without disappearing from Tutorful altogether. Weekly availability became part of onboarding, so Instant Book could rely on tutors' real hours from day one."
+            }
+          ]
+        },
+        {
+          "title": "Reflection",
+          "blocks": [
+            {
+              "p": "**Business goals and user goals can align.** Students wanted lessons that actually happen; tutors wanted flexibility. Asking for availability and capacity served both: more reliable bookings for students and Tutorful, and more control for tutors."
+            },
+            {
+              "p": "**What I'd do differently.** I'd design for existing tutors at the same time as new ones. Onboarding captured new tutors' hours, but existing tutors, who take most Instant Book lessons, needed their own prompt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "experian-ui",
+      "title": "Experian: a homepage that explains before it sells",
+      "summary": "Redesigning experian.co.uk and product launch pages so people understand a credit product before they're asked to sign up for it.",
+      "tags": [
+        "Web",
+        "Conversion",
+        "UI design"
+      ],
+      "years": "2020 – 2022",
+      "meta_line": [
+        "Experian Consumer Services",
+        "Web",
+        "Nov 2020 – Jul 2022",
+        "Senior Digital Designer, 1 of 3"
+      ],
+      "cover": {
+        "desktop": "experian-ui/mockDesk.jpg",
+        "mobile": "experian-ui/mockMob.jpg",
+        "tone": "blue",
+        "chips": [
+          "Comprehension 4 → 6 of 8",
+          "Free score first"
+        ]
+      },
+      "hero": {
+        "desktop": "experian-ui/mockDesk.jpg",
+        "mobile": "experian-ui/mockMob.jpg",
+        "tone": "blue",
+        "chips": [
+          "Comprehension 4 → 6 of 8",
+          "Free score first"
+        ]
+      },
+      "metrics": [
+        [
+          "+6%",
+          "free sign-ups from the homepage"
+        ],
+        [
+          "4 → 6",
+          "of 8 participants understood the product"
+        ],
+        [
+          "1 → 4",
+          "of 6 willing to try it"
+        ]
+      ],
+      "chapters": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "p": "As Senior Digital Designer at Experian, I led design for e-commerce marketing projects and product optimisations. This case study covers the redesign of the experian.co.uk homepage and launch pages for UK consumer credit products, including Experian Boost."
+            },
+            {
+              "problem": "The homepage had to do two jobs at once: help people understand credit scores, and convert them to the free Experian account or the paid CreditExpert subscription. For a new product like Experian Boost, people had to understand what it did before they would trust it with their data. The old homepage tried to say everything at once: too many products competed for attention, and the free credit score, the main reason people visited, was easy to miss on mobile."
+            },
+            {
+              "outcomes": [
+                "A new homepage built around the free credit score",
+                "Redesigned launch pages for UK consumer credit products, including Experian Boost",
+                "Free account sign-ups from the homepage rose by **6%** in A/B testing, with no drop in CreditExpert trial starts",
+                "In usability testing, comprehension rose from **4 to 6** out of 8 participants",
+                "Willingness to try the product rose from **1 to 4** out of 6 participants surveyed"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Role & constraints",
+          "blocks": [
+            {
+              "p": "I was one of three designers on the work, combining hands-on design with formal people management. I line managed one designer, overseeing their day-to-day work, performance and development, and shortlisted, selected and managed freelance designers, including the associated expenditure. Around the same time, I co-led the redesign of account management, login journeys and two-factor authentication."
+            },
+            {
+              "list": [
+                "**Regulated product**: credit information needs careful, accurate wording.",
+                "**Testing culture**: designs went through the Optimisation team, so components had to be testable on their own.",
+                "**Shared design system**: the homepage had to use Experian's existing components and sit comfortably alongside pages owned by other teams."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discovery",
+          "blocks": [
+            {
+              "p": "I started with analytics and existing research. Most visitors came for one thing, their credit score, and more than half of homepage visits were on mobile. Many existing customers used the homepage only to log in. A review of competitors such as ClearScore and Credit Karma showed them leading with the free score and keeping paid upgrades secondary. From there, I treated each page as a hypothesis and tested different versions with users."
+            },
+            {
+              "flows": [
+                {
+                  "label": "Visitor journey",
+                  "tone": "flow--after",
+                  "steps": [
+                    "Lands on homepage",
+                    "!Understands the free score",
+                    {
+                      "branch": [
+                        "Sign up free",
+                        "Upgrade to CreditExpert"
+                      ]
+                    },
+                    "Sees their score"
+                  ]
+                }
+              ],
+              "caption": "The journey the homepage had to support"
+            }
+          ]
+        },
+        {
+          "title": "Solution",
+          "blocks": [
+            {
+              "h": "A homepage that leads with the free score"
+            },
+            {
+              "p": "I designed the homepage to lead with what most visitors came for, the free credit score, and to make the next step obvious on every device."
+            },
+            {
+              "devices": {
+                "desktop": [
+                  "experian-ui/home2.jpg",
+                  "Homepage on desktop"
+                ],
+                "mobile": [
+                  [
+                    "experian-ui/homeMock.jpg",
+                    "Homepage on devices"
+                  ]
+                ]
+              },
+              "caption": "Homepage on desktop and devices"
+            },
+            {
+              "h": "Free product page"
+            },
+            {
+              "p": "I rebuilt the free product page from modular sections that explain the benefits plainly and repeat the call to action."
+            },
+            {
+              "compare": {
+                "before": {
+                  "src": "experian-ui/freeCurrent.jpg",
+                  "alt": "Before: the current free product page"
+                },
+                "after": {
+                  "src": "experian-ui/freeProposed.jpg",
+                  "alt": "After: the proposed free product page"
+                }
+              }
+            },
+            {
+              "h": "Reusable components"
+            },
+            {
+              "p": "I designed each section as a component the Optimisation team could test and reuse, so we could learn which messages worked without redesigning whole pages."
+            },
+            {
+              "images": "three",
+              "items": [
+                [
+                  "experian-ui/comp1.jpg",
+                  "Component 1"
+                ],
+                [
+                  "experian-ui/comp2.jpg",
+                  "Component 2"
+                ],
+                [
+                  "experian-ui/comp3.jpg",
+                  "Component 3"
+                ]
+              ]
+            },
+            {
+              "h": "Testing for clarity"
+            },
+            {
+              "p": "I redesigned the launch pages for Experian Boost and tested different versions with users. Comprehension rose from four to six out of eight participants, while willingness to try the product increased from one to four out of six surveyed."
+            },
+            {
+              "h": "Leading design"
+            },
+            {
+              "cards": [
+                [
+                  "Line management",
+                  "I directly managed a designer, with formal responsibility for their performance, development and day-to-day work, giving feedback and maintaining design quality."
+                ],
+                [
+                  "External designers",
+                  "I shortlisted, selected and managed freelance designers, overseeing the quality of their work and the associated expenditure."
+                ],
+                [
+                  "Planning and resources",
+                  "I managed design project timelines and workloads, balancing competing priorities and delivery deadlines."
+                ],
+                [
+                  "Sharing knowledge",
+                  "I mentored colleagues and external agencies on applying brand guidelines, and gave feedback to keep work consistent."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Results",
+          "blocks": [
+            {
+              "metrics": [
+                [
+                  "+6%",
+                  "free account sign-ups from the homepage"
+                ],
+                [
+                  "4 weeks",
+                  "A/B test against the old homepage"
+                ],
+                [
+                  "4 → 6",
+                  "of 8 participants understood the product"
+                ],
+                [
+                  "1 → 4",
+                  "of 6 participants willing to try it"
+                ]
+              ]
+            },
+            {
+              "p": "The new homepage increased free sign-ups by 6% without taking anything away from CreditExpert: paid trial starts held steady. The test ran for four weeks with Experian's Optimisation team. In usability testing of the redesigned Experian Boost launch pages, comprehension rose from four to six out of eight participants, and willingness to try the product rose from one to four out of six surveyed."
+            }
+          ]
+        },
+        {
+          "title": "Reflection",
+          "blocks": [
+            {
+              "p": "**Clarity builds trust.** This work showed me how much clarity matters in building trust and helping people feel confident using a service, especially when you're asking them to share financial data."
+            },
+            {
+              "p": "**Design for testing.** Designing every section to work on its own pushed me towards modular components and a clear hypothesis for each change."
+            },
+            {
+              "p": "**What I'd do differently.** I'd pair the quantitative tests with more qualitative research earlier. The numbers told us which version worked better, but not always why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "experian-print",
+      "title": "Experian print: campaigns, events and a rebrand",
+      "summary": "Out-of-home ads, an exhibition stand, a taxi wrap, and letters and forms for a new identity.",
+      "tags": [
+        "Print",
+        "OOH",
+        "Brand"
+      ],
+      "years": "2015 – 2020",
+      "meta_line": [
+        "Experian",
+        "Print & environmental",
+        "Aug 2015 – Nov 2020",
+        "Digital Designer"
+      ],
+      "cover": "experian-print/ds-tcp1.jpg",
+      "hero": "experian-print/ds-6S1.jpg",
+      "metrics": [
+        [
+          "4",
+          "bodies of print work"
+        ],
+        [
+          "OOH",
+          "Tube and bus stop"
+        ],
+        [
+          "2016",
+          "global rebrand"
+        ]
+      ],
+      "chapters": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "cards": [
+                [
+                  "Meet your Data Self (Jan 2018)",
+                  "Out-of-home ads for Experian's national campaign: London Underground car panels and bus stop posters."
+                ],
+                [
+                  "Data Breach",
+                  "An exhibition stand to explain Experian's Data Breach products to B2B prospects."
+                ],
+                [
+                  "ProtectMyID",
+                  "A taxi wrap for ProtectMyID in Glasgow."
+                ],
+                [
+                  "Letters and forms (Dec 2016)",
+                  "Consumer letters and forms redesigned for Experian's global rebrand."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Meet your Data Self",
+          "blocks": [
+            {
+              "p": "The campaign encouraged people across the UK to use their financial data to get better credit deals."
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "experian-print/ds-6S1.jpg",
+                  "Bus stop poster"
+                ],
+                [
+                  "experian-print/ds-6s1_p.jpg",
+                  "Bus stop poster close-up"
+                ],
+                [
+                  "experian-print/ds-tcp1.jpg",
+                  "Tube car panel"
+                ],
+                [
+                  "experian-print/ds-tcp2.jpg",
+                  "Tube car panel in a carriage"
+                ]
+              ]
+            },
+            {
+              "h": "FreeScore Tube panels"
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "experian-print/tube-track1.jpg",
+                  "FreeScore trackside poster"
+                ],
+                [
+                  "experian-print/freescore-tcp.jpg",
+                  "FreeScore Tube car panel"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Data Breach",
+          "blocks": [
+            {
+              "p": "Data breaches were on the rise. The stand positioned Experian as a partner that helps businesses prevent and recover from them."
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "experian-print/db-standC1.jpg",
+                  "Exhibition stand design"
+                ],
+                [
+                  "experian-print/db-exh2.jpg",
+                  "Stand at an event"
+                ]
+              ]
+            },
+            {
+              "images": "three",
+              "items": [
+                [
+                  "experian-print/db-rollup1.jpg",
+                  "Roll-up banner"
+                ],
+                [
+                  "experian-print/db-rollup2.jpg",
+                  "Roll-up banner"
+                ],
+                [
+                  "experian-print/db-exh4.jpg",
+                  "Stand with literature"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "ProtectMyID & rebrand",
+          "blocks": [
+            {
+              "h": "ProtectMyID taxi wrap, Glasgow"
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "experian-print/pmid-taxi_design.jpg",
+                  "Taxi wrap artwork"
+                ],
+                [
+                  "experian-print/pmid-taxi1.jpg",
+                  "Wrapped taxis in Glasgow"
+                ]
+              ]
+            },
+            {
+              "h": "Letters and forms"
+            },
+            {
+              "p": "I co-led the rollout of Experian's 2016 global rebrand across consumer division marketing channels, coordinating design activities and managing competing priorities. As part of it, I redesigned consumer letters and forms to match the new identity."
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "experian-print/letter-forms1.jpg",
+                  "Redesigned letter"
+                ],
+                [
+                  "experian-print/letter-forms2.jpg",
+                  "Redesigned form"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "experian-motion",
+      "title": "Experian motion: animated display and social ads",
+      "summary": "Programmatic banners, Facebook ads and short motion graphics for Experian campaigns.",
+      "tags": [
+        "Motion",
+        "Display",
+        "Social"
+      ],
+      "years": "2015 – 2020",
+      "meta_line": [
+        "Experian",
+        "Motion & digital advertising",
+        "Aug 2015 – Nov 2020",
+        "Digital Designer: design & animation"
+      ],
+      "cover": "experian-motion/Display-Banners-DS.jpg",
+      "hero": "experian-motion/Facebook-Animation.jpg",
+      "metrics": [
+        [
+          "5",
+          "motion graphics"
+        ],
+        [
+          "10s",
+          "square social format"
+        ],
+        [
+          "2018",
+          "Meet your Data Self campaign"
+        ]
+      ],
+      "chapters": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "p": "For campaigns such as \"Meet your Data Self\" (January 2018), I designed and animated digital ads for display networks and social media."
+            },
+            {
+              "p": "I also introduced micro-animations to the in-house design team and ran a practical training session, which led my manager to bring them into his own workflow."
+            }
+          ]
+        },
+        {
+          "title": "Display & social",
+          "blocks": [
+            {
+              "h": "Programmatic display banners"
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "experian-motion/Display-Banners-DS.jpg",
+                  "Meet your Data Self banners"
+                ],
+                [
+                  "experian-motion/Display-Banners-FreeScore.jpg",
+                  "FreeScore banners"
+                ]
+              ]
+            },
+            {
+              "h": "Facebook ads"
+            },
+            {
+              "video": [
+                [
+                  "experian-motion/video/facebook-animation.mp4",
+                  "experian-motion/Facebook-Animation.jpg",
+                  "Facebook animation"
+                ]
+              ]
+            },
+            {
+              "images": "two",
+              "items": [
+                [
+                  "experian-motion/Facebook-DR-FreeScore.jpg",
+                  "FreeScore direct-response ad"
+                ],
+                [
+                  "experian-motion/Facebook-DR_2.jpg",
+                  "Direct-response ad"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Motion graphics",
+          "blocks": [
+            {
+              "h": "Who do you check out online?"
+            },
+            {
+              "p": "A series of five 10-second square animations, each revealing one survey stat."
+            },
+            {
+              "video": [
+                [
+                  "experian-motion/video/who.mp4",
+                  "experian-motion/mg-Who-do-you-check-out-online.jpg",
+                  "Who do you check out online?"
+                ],
+                [
+                  "experian-motion/video/boss.mp4",
+                  "experian-motion/mg-Boss.jpg",
+                  "Boss"
+                ],
+                [
+                  "experian-motion/video/ex-partner.mp4",
+                  "experian-motion/mg-Ex-partner.jpg",
+                  "Ex-partner"
+                ],
+                [
+                  "experian-motion/video/dates.mp4",
+                  "experian-motion/mg-Dates.jpg",
+                  "Dates"
+                ],
+                [
+                  "experian-motion/video/school-friends.mp4",
+                  "experian-motion/mg-School-Friends.jpg",
+                  "School friends"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
