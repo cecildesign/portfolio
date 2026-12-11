@@ -64,8 +64,13 @@ python3 scripts/package.py
 ```
 This rebuilds the site and copies only the files it needs (about 24 MB) into `dist/`. It stops if any link or image is broken.
 
-First deploy: drag the `dist` folder onto https://app.netlify.com/drop, then claim the site in your Netlify account.
-Updates: in Netlify, open the site, go to **Deploys**, and drag the new `dist` folder onto the drop area.
+The live site (cecilcampbell.design) deploys from GitHub. Netlify runs that command on every push and publishes `dist/`.
+
+1. Make changes on a branch and open a pull request.
+2. Netlify adds a **Deploy Preview** link to the PR, so you can check the changes before they go live.
+3. Merge the PR into `main`. Netlify then builds and publishes the live site automatically.
+
+`main` is protected: changes only reach it through a pull request. Netlify Drop and CLI deploys to production are switched off.
 
 `_headers` sets caching (CSS and JS are versioned, so they cache for a year) and basic security headers. `404.html` is the not-found page.
 Once you know the live address, add `"url": "https://your-domain"` under `site` in `content/projects.json` and add an `assets/og-image.jpg` (1200×630) for link previews.
