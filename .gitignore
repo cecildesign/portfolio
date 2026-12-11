@@ -5,7 +5,7 @@ node_modules/
 *.log
 dist/
 
-# Private, kept on this Mac only (salary details, phone number, ex-employer brand files)
-materials/
-cv/
-jobs/
+# Private: kept in iCloud (Portfolio Private), linked here (salary details, phone number, ex-employer brand files)
+materials
+cv
+jobs
